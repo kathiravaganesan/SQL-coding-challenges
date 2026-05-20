@@ -5,7 +5,7 @@ This repository contains my SQL assignments and end-to-end project, demonstratin
 
 ## Tools & Technologies Used
 - SQL
-- MySQL / SQL Server (or your tool name if needed)
+- MySQL / SQL Server
 - Database Management Concepts
 
 ## Repository Contents
