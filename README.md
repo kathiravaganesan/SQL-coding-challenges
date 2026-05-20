@@ -46,4 +46,4 @@ This repository represents my practical knowledge and hands-on experience in SQL
 
 ---
 
-👨‍💻 **Author:** Kathiravaganesan
+**Author:** Kathiravaganesan
